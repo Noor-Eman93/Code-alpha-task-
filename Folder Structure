@@ -1,0 +1,18 @@
+flashcard-app/
+├── public/ # Static assets (favicons, manifest)
+├── src/
+│ ├── assets/ # Images, custom fonts, or global icons
+│ ├── components/ # Reusable UI components
+│ │ ├── Flashcard.js # Logic for displaying front/back of the card
+│ │ ├── Button.js # Styled buttons for Next/Prev/Delete
+│ │ └── CardForm.js # The form used to Add/Edit flashcards
+│ ├── data/
+│ │ └── initialData.js # Array of objects (your starter flashcards)
+│ ├── hooks/ # (Optional) Custom logic for managing state
+│ ├── styles/ # CSS or Styled-component files
+│ │ └── App.css # Global styling for a "clean and minimal" look
+│ ├── App.js # Main container managing the app state
+│ └── index.js # Entry point of the application
+├── .gitignore # Files to exclude from Git
+├── package.json # Project dependencies and metadata
+└── README.md # Brief instructions on how to run your app
